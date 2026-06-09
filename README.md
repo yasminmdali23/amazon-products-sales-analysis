@@ -14,6 +14,8 @@ An interactive Power BI dashboard designed to monitor and evaluate business perf
 * **Top Performers:** Dynamic bar charts ranking the "Top 5 Products by YTD Sales" (led by Nikon products) alongside "Top 5 Products by YTD Reviews" (led by SanDisk storage products).
 * **Interactive Filtering Pane:** Slicers allowing granular data exploration by specific Product Category, Fiscal Quarter (Q1-Q4), and Year (2019-2022).
 
+![Amazon Dashboard](InShot_20260603_074107710.jpg)
+
 ## 🛠️ Tools & Technologies
 * **Power BI Desktop:** DAX (Data Analysis Expressions), Data Modeling, Power Query, and Interactive Dashboard Design.
 
